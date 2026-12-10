@@ -1,0 +1,7 @@
+freq_cap,users_above_cap,pct_users_above_cap,excess_impressions_saved,pct_total_imps_saved,conversions_in_capped_users,pct_total_conv_in_capped_users
+75,36125,6.4,2567694,18.32,5926,41.09
+100,22054,3.91,1852655,13.22,3779,26.2
+120,15767,2.79,1475999,10.53,2661,18.45
+125,14583,2.58,1399621,9.99,2429,16.84
+150,10200,1.81,1092916,7.8,1656,11.48
+200,5694,1.01,708495,5.06,887,6.15
